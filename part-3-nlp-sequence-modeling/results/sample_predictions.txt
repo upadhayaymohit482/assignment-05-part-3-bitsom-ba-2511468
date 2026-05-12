@@ -1,0 +1,53 @@
+Sample Predictions - TF-IDF + Logistic Regression
+=======================================================
+
+1. Text: like new payment easy use ticket number
+Actual: positive
+Predicted: positive
+Result: Correct
+
+2. Text: great service clear communication support team
+Actual: positive
+Predicted: positive
+Result: Correct
+
+3. Text: refund pending experience frustrating
+Actual: negative
+Predicted: negative
+Result: Correct
+
+4. Text: app crashes try use analytics
+Actual: negative
+Predicted: negative
+Result: Correct
+
+5. Text: response team helpful professional
+Actual: positive
+Predicted: positive
+Result: Correct
+
+6. Text: explain difference plans
+Actual: neutral
+Predicted: neutral
+Result: Correct
+
+7. Text: like new video easy use
+Actual: positive
+Predicted: positive
+Result: Correct
+
+8. Text: like new report download easy use
+Actual: positive
+Predicted: positive
+Result: Correct
+
+9. Text: explain difference plans
+Actual: neutral
+Predicted: neutral
+Result: Correct
+
+10. Text: want understand warranty terms product
+Actual: neutral
+Predicted: neutral
+Result: Correct
+

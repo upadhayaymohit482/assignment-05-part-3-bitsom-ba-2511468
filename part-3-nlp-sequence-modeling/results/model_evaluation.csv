@@ -1,0 +1,4 @@
+model,accuracy,precision_weighted,recall_weighted,f1_weighted
+TF-IDF + Logistic Regression,1.0,1.0,1.0,1.0
+Bag of Words + MultinomialNB,1.0,1.0,1.0,1.0
+Conceptual LSTM Architecture,"Designed, not trained",N/A,N/A,N/A
